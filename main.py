@@ -3,7 +3,7 @@ import pathlib
 
 LINE = (
     "This week your reviewer will leave one comment on your 400-line "
-    "refactor: '?' -- and it will be fair."
+    "refactor: '?' — and it will be fair."
 )
 
 out_dir = pathlib.Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
